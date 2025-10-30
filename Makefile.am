@@ -46,6 +46,7 @@ src/parse.c: src/config/parse.y src/server.h src/config/config_file.h
 	$(YACCCOMPILE) --output-file=$@ $<
 
 shittyd_SOURCES = $(core_headers) $(core_src)
+shittyd_LDADD   = -luring -lhttp_parser -lz -lpthread
 sbin_PROGRAMS   = shittyd
 
 dist_man_MANS  =
