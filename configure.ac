@@ -36,6 +36,7 @@ AC_PROG_INSTALL
 AC_HAVE_LIBRARY(pthread,,     AC_MSG_ERROR(Missing pthread library))
 AC_HAVE_LIBRARY(z,,           AC_MSG_ERROR(Missing zlib library))
 AC_HAVE_LIBRARY(http_parser,, AC_MSG_ERROR(Missing Joyent HTTP parser library))
+AC_HAVE_LIBRARY(uring,,       AC_MSG_ERROR(Missing liburing library))
 
 AC_C_INLINE
 
